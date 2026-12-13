@@ -1,0 +1,40 @@
+{"alerts": 39, "from": "2026-12-12T05:01:43.755266+00:00", "ledger": "2026-12-12", "previous_sha256": "17567006c448f1abbefd5a5d10a8f7c49d77f407357867c7d991623215f26556", "to": "2026-12-13T05:01:10.703104+00:00"}
+{"crowd_chance": 0.515, "data_chance": 0.6485, "price": 0.52, "sent": "2026-12-12T05:05:14.397361+00:00", "side": "yes", "ticker": "KXBTC15M-26DEC120015-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.605, "data_chance": 0.7866, "price": 0.61, "sent": "2026-12-12T05:05:18.827705+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC120015-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.815, "data_chance": 0.6556, "price": 0.82, "sent": "2026-12-12T06:35:19.213411+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC120145-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.815, "data_chance": 0.6985, "price": 0.82, "sent": "2026-12-12T06:51:27.275134+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC120200-00", "type": "crypto 15-min"}
+{"book_chance": 0.7989, "price": 0.81, "sent": "2026-12-12T15:01:24.888153+00:00", "side": "no", "ticker": "KXEPLGAME-26DEC12MCICFC-CFC", "type": "morning pick"}
+{"book_chance": 0.84, "price": 0.86, "sent": "2026-12-12T15:01:24.888153+00:00", "side": "yes", "ticker": "KXLALIGAGAME-26DEC12MCFBAR-BAR", "type": "morning pick"}
+{"book_chance": 0.7556, "price": 0.76, "sent": "2026-12-12T15:01:24.888153+00:00", "side": "no", "ticker": "KXLIGUE1GAME-26DEC12ANGRCS-ANG", "type": "morning pick"}
+{"book_chance": 0.7767, "price": 0.79, "sent": "2026-12-12T15:01:24.888153+00:00", "side": "no", "ticker": "KXLIGUE1GAME-26DEC12STBEST-EST", "type": "morning pick"}
+{"book_chance": 0.845, "price": 0.85, "sent": "2026-12-12T15:01:24.888153+00:00", "side": "no", "ticker": "KXSERIEAGAME-26DEC12COMBFC-BFC", "type": "morning pick"}
+{"crowd_chance": 0.355, "data_chance": 0.2253, "price": 0.65, "sent": "2026-12-12T17:05:15.881944+00:00", "side": "no", "ticker": "KXSOL15M-26DEC121215-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.345, "data_chance": 0.5, "price": 0.35, "sent": "2026-12-12T17:20:19.559927+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC121230-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.655, "data_chance": 0.5158, "price": 0.66, "sent": "2026-12-12T18:05:20.592001+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC121315-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.745, "data_chance": 0.8464, "price": 0.75, "sent": "2026-12-12T18:35:16.020954+00:00", "side": "yes", "ticker": "KXSOL15M-26DEC121345-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.625, "data_chance": 0.4909, "price": 0.38, "sent": "2026-12-12T19:50:22.113516+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC121500-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.205, "data_chance": 0.3329, "price": 0.8, "sent": "2026-12-12T20:05:16.005767+00:00", "side": "no", "ticker": "KXSOL15M-26DEC121515-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.585, "data_chance": 0.6857, "price": 0.59, "sent": "2026-12-12T20:20:13.466422+00:00", "side": "yes", "ticker": "KXBTC15M-26DEC121530-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.425, "data_chance": 0.5588, "price": 0.43, "sent": "2026-12-12T20:20:14.366516+00:00", "side": "yes", "ticker": "KXETH15M-26DEC121530-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.405, "data_chance": 0.576, "price": 0.41, "sent": "2026-12-12T20:36:27.652603+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC121545-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.595, "data_chance": 0.6966, "price": 0.6, "sent": "2026-12-12T21:05:15.193604+00:00", "side": "yes", "ticker": "KXETH15M-26DEC121615-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.625, "data_chance": 0.4687, "price": 0.38, "sent": "2026-12-12T21:05:21.189635+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC121615-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.635, "data_chance": 0.4503, "price": 0.37, "sent": "2026-12-12T22:05:18.239649+00:00", "side": "no", "ticker": "KXXRP15M-26DEC121715-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.645, "data_chance": 0.5184, "price": 0.65, "sent": "2026-12-12T22:05:20.645918+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC121715-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.685, "data_chance": 0.8758, "price": 0.69, "sent": "2026-12-12T22:20:13.808763+00:00", "side": "yes", "ticker": "KXBTC15M-26DEC121730-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.465, "data_chance": 0.3069, "price": 0.54, "sent": "2026-12-12T22:50:17.812511+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC121800-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.655, "data_chance": 0.5208, "price": 0.66, "sent": "2026-12-12T23:20:15.282525+00:00", "side": "yes", "ticker": "KXETH15M-26DEC121830-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.575, "data_chance": 0.4568, "price": 0.43, "sent": "2026-12-12T23:20:17.351995+00:00", "side": "no", "ticker": "KXSOL15M-26DEC121830-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.48, "data_chance": 0.3611, "price": 0.53, "sent": "2026-12-12T23:35:22.469000+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC121845-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.715, "data_chance": 0.5746, "price": 0.72, "sent": "2026-12-12T23:50:18.239271+00:00", "side": "yes", "ticker": "KXSOL15M-26DEC121900-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.565, "data_chance": 0.4415, "price": 0.44, "sent": "2026-12-13T00:05:15.344465+00:00", "side": "no", "ticker": "KXBTC15M-26DEC121915-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.565, "data_chance": 0.4633, "price": 0.44, "sent": "2026-12-13T01:05:18.905348+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC122015-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.335, "data_chance": 0.4395, "price": 0.67, "sent": "2026-12-13T02:05:15.107444+00:00", "side": "no", "ticker": "KXETH15M-26DEC122115-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.305, "data_chance": 0.4065, "price": 0.7, "sent": "2026-12-13T02:50:14.450474+00:00", "side": "no", "ticker": "KXETH15M-26DEC122200-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.675, "data_chance": 0.868, "price": 0.68, "sent": "2026-12-13T03:05:19.273355+00:00", "side": "yes", "ticker": "KXBTC15M-26DEC122215-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.855, "data_chance": 0.967, "price": 0.86, "sent": "2026-12-13T03:05:22.349257+00:00", "side": "yes", "ticker": "KXETH15M-26DEC122215-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.685, "data_chance": 0.5809, "price": 0.69, "sent": "2026-12-13T04:20:20.460957+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC122330-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.605, "data_chance": 0.7806, "price": 0.61, "sent": "2026-12-13T04:35:16.073596+00:00", "side": "yes", "ticker": "KXETH15M-26DEC122345-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.625, "data_chance": 0.7805, "price": 0.63, "sent": "2026-12-13T04:35:18.796601+00:00", "side": "yes", "ticker": "KXSOL15M-26DEC122345-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.835, "data_chance": 0.7086, "price": 0.84, "sent": "2026-12-13T04:35:21.974258+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC122345-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.67, "data_chance": 0.5484, "price": 0.68, "sent": "2026-12-13T04:50:19.909824+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC130000-00", "type": "crypto 15-min"}
