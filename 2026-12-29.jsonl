@@ -1,0 +1,126 @@
+{"alerts": 125, "from": "2026-12-29T05:02:29.002265+00:00", "ledger": "2026-12-29", "previous_sha256": "debca2f35f43778cf3ff9464c92cf64bf2166c39e6c0d976993d3e23c3e14bc7", "to": "2026-12-30T05:03:14.037077+00:00"}
+{"kalshi_chance": 0.68, "price": 0.69, "sent": "2026-12-29T05:09:04.644350+00:00", "side": "yes", "ticker": "KXBTCTHRESHOLD-29DEC26-BETWEEN", "type": "new market"}
+{"kalshi_chance": 0.515, "price": 0.53, "sent": "2026-12-29T05:09:04.644350+00:00", "side": "yes", "ticker": "KXNBA1HSPREAD-26DEC29SASMEM-SAS2", "type": "new market"}
+{"kalshi_chance": 0.835, "price": 0.85, "sent": "2026-12-29T05:09:04.644350+00:00", "side": "yes", "ticker": "KXNBAPTS-26DEC29CHIATL-ATLOOKONGWU17-10", "type": "new market"}
+{"crowd_chance": 0.295, "data_chance": 0.1898, "price": 0.71, "sent": "2026-12-29T05:20:30.870823+00:00", "side": "no", "ticker": "KXXRP15M-26DEC290030-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.495, "data_chance": 0.3783, "price": 0.51, "sent": "2026-12-29T05:35:29.967959+00:00", "side": "no", "ticker": "KXXRP15M-26DEC290045-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.9, "price": 0.91, "sent": "2026-12-29T05:39:19.990713+00:00", "side": "no", "ticker": "KXNBA3D-26DEC29MIADAL-DALCFLAGG32", "type": "new market"}
+{"kalshi_chance": 0.805, "price": 0.82, "sent": "2026-12-29T05:39:19.990713+00:00", "side": "yes", "ticker": "KXNBA3PT-26DEC29MIADAL-DALCFLAGG32-1", "type": "new market"}
+{"kalshi_chance": 0.855, "price": 0.87, "sent": "2026-12-29T05:39:19.990713+00:00", "side": "yes", "ticker": "KXNBAPTSPROT-26DEC29CHIATL-ATLNALEXANDERWALKER7-15", "type": "new market"}
+{"crowd_chance": 0.635, "data_chance": 0.5, "price": 0.64, "sent": "2026-12-29T05:50:31.110087+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC290100-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.635, "data_chance": 0.511, "price": 0.64, "sent": "2026-12-29T06:05:34.201903+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC290115-15", "type": "crypto 15-min"}
+{"kalshi_chance": 0.895, "price": 0.91, "sent": "2026-12-29T06:09:20.793145+00:00", "side": "yes", "ticker": "KXNBAPTS-26DEC29BKNPOR-PORJMORANT1-10", "type": "new market"}
+{"kalshi_chance": 0.9, "price": 0.92, "sent": "2026-12-29T06:09:20.793145+00:00", "side": "yes", "ticker": "KXNBAPTSPROT-26DEC29MIADAL-MIABADEBAYO13-10", "type": "new market"}
+{"kalshi_chance": 0.495, "price": 0.51, "sent": "2026-12-29T06:41:24.889179+00:00", "side": "yes", "ticker": "KXEBASKETBALLGAME-26DEC290344ICEKZACH-ICEK", "type": "new market"}
+{"kalshi_chance": 0.89, "price": 0.9, "sent": "2026-12-29T06:41:24.889179+00:00", "side": "yes", "ticker": "KXNBA3PT-26DEC29SASMEM-MEMCCOWARD23-1", "type": "new market"}
+{"kalshi_chance": 0.89, "price": 0.91, "sent": "2026-12-29T06:41:24.889179+00:00", "side": "yes", "ticker": "KXNBAASTPROT-26DEC29BKNPOR-BKNJRANDLE30-2", "type": "new market"}
+{"kalshi_chance": 0.895, "price": 0.9, "sent": "2026-12-29T15:00:38.255881+00:00", "side": "yes", "ticker": "KXNBAPTS-26DEC29PHISAC-PHILJAMES23-10", "type": "new market"}
+{"kalshi_chance": 0.895, "price": 0.91, "sent": "2026-12-29T15:00:38.255881+00:00", "side": "yes", "ticker": "KXNBAPTSPROT-26DEC29PHISAC-PHITMAXEY0-15", "type": "new market"}
+{"kalshi_chance": 0.315, "price": 0.32, "sent": "2026-12-29T15:00:38.255881+00:00", "side": "yes", "ticker": "KXUSDJPY-26DEC3010-B162.625", "type": "new market"}
+{"crowd_chance": 0.495, "data_chance": 0.2609, "price": 0.51, "sent": "2026-12-29T15:05:29.205696+00:00", "side": "no", "ticker": "KXBTC15M-26DEC291015-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.365, "data_chance": 0.1925, "price": 0.64, "sent": "2026-12-29T15:05:31.643748+00:00", "side": "no", "ticker": "KXSOL15M-26DEC291015-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.365, "data_chance": 0.168, "price": 0.64, "sent": "2026-12-29T15:05:35.653662+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC291015-15", "type": "crypto 15-min"}
+{"book_chance": 0.8152, "price": 0.83, "sent": "2026-12-29T15:18:35.730915+00:00", "side": "no", "ticker": "KXEPLGAME-26DEC29EVEMCI-EVE", "type": "morning pick"}
+{"book_chance": 0.7956, "price": 0.8, "sent": "2026-12-29T15:18:35.730915+00:00", "side": "no", "ticker": "KXEPLGAME-26DEC29HULLEE-HUL", "type": "morning pick"}
+{"book_chance": 0.7364, "price": 0.75, "sent": "2026-12-29T15:18:35.730915+00:00", "side": "yes", "ticker": "KXNBAGAME-26DEC29BKNPOR-POR", "type": "morning pick"}
+{"book_chance": 0.8264, "price": 0.85, "sent": "2026-12-29T15:18:35.730915+00:00", "side": "yes", "ticker": "KXNBAGAME-26DEC29MILOKC-OKC", "type": "morning pick"}
+{"book_chance": 0.7662, "price": 0.78, "sent": "2026-12-29T15:18:35.730915+00:00", "side": "yes", "ticker": "KXNBAGAME-26DEC29PHISAC-PHI", "type": "morning pick"}
+{"kalshi_chance": 0.126, "price": 0.133, "sent": "2026-12-29T15:31:45.200762+00:00", "side": "yes", "ticker": "KXNBAESCALATORPTS-26DEC29BKNPOR-PORDAVDIJA8", "type": "new market"}
+{"kalshi_chance": 0.5, "price": 0.51, "sent": "2026-12-29T15:31:45.200762+00:00", "side": "yes", "ticker": "KXNHLAST-26DEC29TORANA-ANAJLACOMBE2-1", "type": "new market"}
+{"kalshi_chance": 0.835, "price": 0.85, "sent": "2026-12-29T15:31:45.200762+00:00", "side": "no", "ticker": "KXUAEPLSPREAD-26DEC29AINAJM-AIN4", "type": "new market"}
+{"crowd_chance": 0.495, "data_chance": 0.3738, "price": 0.51, "sent": "2026-12-29T15:35:32.246443+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC291045-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.755, "price": 0.76, "sent": "2026-12-29T16:03:36.655031+00:00", "side": "yes", "ticker": "KXNBAPRA-26DEC29MIADAL-DALCFLAGG32-40", "type": "new market"}
+{"kalshi_chance": 0.87, "price": 0.89, "sent": "2026-12-29T16:03:36.655031+00:00", "side": "yes", "ticker": "KXNBAPTS-26DEC29MIADAL-DALCFLAGG32-20", "type": "new market"}
+{"kalshi_chance": 0.455, "price": 0.47, "sent": "2026-12-29T16:03:36.655031+00:00", "side": "yes", "ticker": "KXNHLPTS-26DEC29PHISEA-SEAVDUNN29-1", "type": "new market"}
+{"crowd_chance": 0.475, "data_chance": 0.374, "price": 0.53, "sent": "2026-12-29T16:05:32.789988+00:00", "side": "no", "ticker": "KXXRP15M-26DEC291115-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.795, "data_chance": 0.6745, "price": 0.8, "sent": "2026-12-29T16:20:31.471210+00:00", "side": "yes", "ticker": "KXBTC15M-26DEC291130-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.855, "data_chance": 0.7351, "price": 0.86, "sent": "2026-12-29T16:20:32.274372+00:00", "side": "yes", "ticker": "KXETH15M-26DEC291130-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.575, "price": 0.58, "sent": "2026-12-29T16:35:19.813807+00:00", "side": "yes", "ticker": "KXEBASKETBALLGAME-26DEC291336RODZLONZ-LONZ", "type": "new market"}
+{"kalshi_chance": 0.31, "price": 0.33, "sent": "2026-12-29T16:35:19.813807+00:00", "side": "yes", "ticker": "KXNHLPTS-26DEC29CARPIT-CARWCARRIER28-1", "type": "new market"}
+{"crowd_chance": 0.74, "data_chance": 0.585, "price": 0.75, "sent": "2026-12-29T16:50:32.561559+00:00", "side": "yes", "ticker": "KXETH15M-26DEC291200-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.735, "data_chance": 0.6244, "price": 0.74, "sent": "2026-12-29T16:50:36.424330+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC291200-00", "type": "crypto 15-min"}
+{"kalshi_chance": 0.805, "price": 0.81, "sent": "2026-12-29T17:07:30.959562+00:00", "side": "yes", "ticker": "KXNBAPRA-26DEC29LACIND-LACBINGRAM7-20", "type": "new market"}
+{"kalshi_chance": 0.63, "price": 0.65, "sent": "2026-12-29T17:07:30.959562+00:00", "side": "yes", "ticker": "KXNBAPTS-26DEC29SASMEM-SASTHARRIS23-10", "type": "new market"}
+{"kalshi_chance": 0.705, "price": 0.72, "sent": "2026-12-29T17:07:30.959562+00:00", "side": "yes", "ticker": "KXNCAAMB1H-26DEC29MEBRWN-BRWN", "type": "new market"}
+{"crowd_chance": 0.919, "data_chance": 0.7845, "price": 0.92, "sent": "2026-12-29T17:20:36.746145+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC291230-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.315, "data_chance": 0.4247, "price": 0.69, "sent": "2026-12-29T17:35:28.472396+00:00", "side": "no", "ticker": "KXETH15M-26DEC291245-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.865, "price": 0.88, "sent": "2026-12-29T17:38:03.592197+00:00", "side": "yes", "ticker": "KXNCAAMB1H-26DEC29LAMBSU-BSU", "type": "new market"}
+{"kalshi_chance": 0.845, "price": 0.86, "sent": "2026-12-29T17:38:03.592197+00:00", "side": "yes", "ticker": "KXNCAAMB1H-26DEC29SDSTNEV-NEV", "type": "new market"}
+{"kalshi_chance": 0.365, "price": 0.38, "sent": "2026-12-29T17:38:03.592197+00:00", "side": "yes", "ticker": "KXNHLPTS-26DEC29CBJMTL-MTLOKAPANEN91-1", "type": "new market"}
+{"kalshi_chance": 0.59, "price": 0.61, "sent": "2026-12-29T18:09:50.595759+00:00", "side": "yes", "ticker": "KXEBASKETBALLGAME-26DEC291526LONZKYLE-LONZ", "type": "new market"}
+{"kalshi_chance": 0.885, "price": 0.9, "sent": "2026-12-29T18:09:50.595759+00:00", "side": "no", "ticker": "KXNBAREB-26DEC29HOULAL-HOUASENGUN28-14", "type": "new market"}
+{"kalshi_chance": 0.255, "price": 0.27, "sent": "2026-12-29T18:09:50.595759+00:00", "side": "yes", "ticker": "KXNHLAST-26DEC29NJUTA-UTAJMARINO6-1", "type": "new market"}
+{"kalshi_chance": 0.78, "price": 0.8, "sent": "2026-12-29T18:40:19.596128+00:00", "side": "yes", "ticker": "KXITFMATCH-26DEC30KOPDEK-KOP", "type": "new market"}
+{"kalshi_chance": 0.12, "price": 0.14, "sent": "2026-12-29T18:40:19.596128+00:00", "side": "yes", "ticker": "KXNCAAWBTOTAL-26DEC29IOWAILL-167", "type": "new market"}
+{"crowd_chance": 0.565, "data_chance": 0.4516, "price": 0.44, "sent": "2026-12-29T18:50:34.269267+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC291400-00", "type": "crypto 15-min"}
+{"kalshi_chance": 0.89, "price": 0.9, "sent": "2026-12-29T19:10:50.062667+00:00", "side": "no", "ticker": "KXNBAPTS-26DEC29MILOKC-MILBBURRIES0-25", "type": "new market"}
+{"kalshi_chance": 0.88, "price": 0.89, "sent": "2026-12-29T19:10:50.062667+00:00", "side": "no", "ticker": "KXNBAREB-26DEC29MILOKC-MILBBURRIES0-10", "type": "new market"}
+{"kalshi_chance": 0.885, "price": 0.9, "sent": "2026-12-29T19:10:50.062667+00:00", "side": "no", "ticker": "KXNBAREBPROT-26DEC29MILOKC-MILBBURRIES0-10", "type": "new market"}
+{"crowd_chance": 0.435, "data_chance": 0.3003, "price": 0.57, "sent": "2026-12-29T19:20:28.220516+00:00", "side": "no", "ticker": "KXBTC15M-26DEC291430-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.385, "data_chance": 0.2618, "price": 0.62, "sent": "2026-12-29T19:20:29.400687+00:00", "side": "no", "ticker": "KXETH15M-26DEC291430-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.465, "data_chance": 0.3413, "price": 0.54, "sent": "2026-12-29T19:20:34.629468+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC291430-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.315, "data_chance": 0.4195, "price": 0.69, "sent": "2026-12-29T19:35:34.061019+00:00", "side": "no", "ticker": "KXXRP15M-26DEC291445-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.87, "price": 0.89, "sent": "2026-12-29T19:41:37.353633+00:00", "side": "yes", "ticker": "KXNBAREB-26DEC29LACIND-LACKWAGLER1-2", "type": "new market"}
+{"kalshi_chance": 0.505, "price": 0.51, "sent": "2026-12-29T19:41:37.353633+00:00", "side": "yes", "ticker": "KXNCAAFTOTAL-26DEC29ECUSCAR-72", "type": "new market"}
+{"kalshi_chance": 0.86, "price": 0.87, "sent": "2026-12-29T19:41:37.353633+00:00", "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC29HCUOKST-OKST53", "type": "new market"}
+{"crowd_chance": 0.585, "data_chance": 0.4407, "price": 0.42, "sent": "2026-12-29T19:50:28.819111+00:00", "side": "no", "ticker": "KXBTC15M-26DEC291500-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.82, "data_chance": 0.6208, "price": 0.83, "sent": "2026-12-29T19:50:29.761513+00:00", "side": "yes", "ticker": "KXETH15M-26DEC291500-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.775, "data_chance": 0.6002, "price": 0.78, "sent": "2026-12-29T19:50:31.840079+00:00", "side": "yes", "ticker": "KXSOL15M-26DEC291500-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.565, "data_chance": 0.4647, "price": 0.44, "sent": "2026-12-29T20:05:32.524038+00:00", "side": "no", "ticker": "KXSOL15M-26DEC291515-15", "type": "crypto 15-min"}
+{"crowd_chance": 0.875, "data_chance": 0.7713, "price": 0.88, "sent": "2026-12-29T20:05:34.752202+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC291515-15", "type": "crypto 15-min"}
+{"kalshi_chance": 0.895, "price": 0.9, "sent": "2026-12-29T20:13:07.098863+00:00", "side": "no", "ticker": "KXEFLL1SPREAD-26DEC29BARBURA-BAR4", "type": "new market"}
+{"kalshi_chance": 0.22, "price": 0.23, "sent": "2026-12-29T20:13:07.098863+00:00", "side": "yes", "ticker": "KXEFLL1SPREAD-26DEC29BLPBRA-BRA4", "type": "new market"}
+{"kalshi_chance": 0.875, "price": 0.88, "sent": "2026-12-29T20:13:07.098863+00:00", "side": "no", "ticker": "KXEFLL1SPREAD-26DEC29WIMLUT-LUT4", "type": "new market"}
+{"crowd_chance": 0.625, "data_chance": 0.5142, "price": 0.63, "sent": "2026-12-29T20:20:29.500558+00:00", "side": "yes", "ticker": "KXETH15M-26DEC291530-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.465, "data_chance": 0.5807, "price": 0.47, "sent": "2026-12-29T20:20:33.457661+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC291530-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.585, "data_chance": 0.4489, "price": 0.42, "sent": "2026-12-29T20:35:30.567957+00:00", "side": "no", "ticker": "KXSOL15M-26DEC291545-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.505, "price": 0.51, "sent": "2026-12-29T20:44:06.141599+00:00", "side": "yes", "ticker": "KXEFLCHAMPIONSHIPSPREAD-26DEC29WBAPNE-PNE4", "type": "new market"}
+{"kalshi_chance": 0.865, "price": 0.87, "sent": "2026-12-29T20:44:06.141599+00:00", "side": "no", "ticker": "KXEFLL1SPREAD-26DEC29WYWSTE-WYW4", "type": "new market"}
+{"kalshi_chance": 0.885, "price": 0.89, "sent": "2026-12-29T20:44:06.141599+00:00", "side": "no", "ticker": "KXEFLL2SPREAD-26DEC29ACSROT-ACS4", "type": "new market"}
+{"kalshi_chance": 0.425, "price": 0.44, "sent": "2026-12-29T21:15:01.627583+00:00", "side": "yes", "ticker": "KXNBABLK-26DEC29HOULAL-HOUATHOMPSON1-1", "type": "new market"}
+{"kalshi_chance": 0.5, "price": 0.51, "sent": "2026-12-29T21:15:01.627583+00:00", "side": "yes", "ticker": "KXNBASTOCKPROT-26DEC29HOULAL-HOUATHOMPSON1-2", "type": "new market"}
+{"kalshi_chance": 0.23, "price": 0.25, "sent": "2026-12-29T21:15:01.627583+00:00", "side": "yes", "ticker": "KXNHLAST-26DEC29VGKCHI-CHIAVLASIC72-1", "type": "new market"}
+{"crowd_chance": 0.565, "data_chance": 0.4008, "price": 0.44, "sent": "2026-12-29T21:20:28.122224+00:00", "side": "no", "ticker": "KXETH15M-26DEC291630-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.385, "data_chance": 0.285, "price": 0.62, "sent": "2026-12-29T21:20:32.265590+00:00", "side": "no", "ticker": "KXXRP15M-26DEC291630-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.81, "price": 0.82, "sent": "2026-12-29T21:45:58.533077+00:00", "side": "yes", "ticker": "KXNBAPRA-26DEC29BKNPOR-PORDLILLARD0-15", "type": "new market"}
+{"kalshi_chance": 0.785, "price": 0.8, "sent": "2026-12-29T21:45:58.533077+00:00", "side": "no", "ticker": "KXNBAPRA-26DEC29PHISAC-PHILJAMES23-40", "type": "new market"}
+{"kalshi_chance": 0.895, "price": 0.9, "sent": "2026-12-29T22:17:03.980998+00:00", "side": "no", "ticker": "KXNBA3PT-26DEC29MILOKC-MILAGREEN20-6", "type": "new market"}
+{"kalshi_chance": 0.895, "price": 0.91, "sent": "2026-12-29T22:17:03.980998+00:00", "side": "no", "ticker": "KXNBA3PTPROT-26DEC29MILOKC-MILAGREEN20-6", "type": "new market"}
+{"kalshi_chance": 0.41, "price": 0.43, "sent": "2026-12-29T22:17:03.980998+00:00", "side": "yes", "ticker": "KXSILVERTHRESHOLD-30DEC26-BETWEEN", "type": "new market"}
+{"crowd_chance": 0.375, "data_chance": 0.5138, "price": 0.38, "sent": "2026-12-29T22:20:26.442225+00:00", "side": "yes", "ticker": "KXETH15M-26DEC291730-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.415, "data_chance": 0.632, "price": 0.42, "sent": "2026-12-29T22:20:28.728995+00:00", "side": "yes", "ticker": "KXSOL15M-26DEC291730-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.425, "data_chance": 0.6659, "price": 0.43, "sent": "2026-12-29T22:20:30.703905+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC291730-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.805, "price": 0.82, "sent": "2026-12-29T22:48:14.983231+00:00", "side": "no", "ticker": "KXNBAPRAPROT-26DEC29PHISAC-PHITMAXEY0-45", "type": "new market"}
+{"kalshi_chance": 0.415, "price": 0.43, "sent": "2026-12-29T23:19:18.350991+00:00", "side": "yes", "ticker": "KXNBA3PT-26DEC29HOULAL-HOUATHOMPSON1-1", "type": "new market"}
+{"kalshi_chance": 0.48, "price": 0.5, "sent": "2026-12-29T23:19:18.350991+00:00", "side": "yes", "ticker": "KXNBAAST-26DEC29HOULAL-HOUJSMITH10-2", "type": "new market"}
+{"crowd_chance": 0.615, "data_chance": 0.2792, "price": 0.39, "sent": "2026-12-29T23:20:27.291623+00:00", "side": "no", "ticker": "KXXRP15M-26DEC291830-30", "type": "crypto 15-min"}
+{"crowd_chance": 0.705, "data_chance": 0.5996, "price": 0.71, "sent": "2026-12-29T23:35:24.340451+00:00", "side": "yes", "ticker": "KXXRP15M-26DEC291845-45", "type": "crypto 15-min"}
+{"kalshi_chance": 0.465, "price": 0.47, "sent": "2026-12-29T23:50:05.506001+00:00", "side": "yes", "ticker": "KXNATGASD-26DEC3017-T2.800", "type": "new market"}
+{"kalshi_chance": 0.145, "price": 0.16, "sent": "2026-12-29T23:50:05.506001+00:00", "side": "yes", "ticker": "KXNCAAWBTOTAL-26DEC29MSUMICH-176", "type": "new market"}
+{"crowd_chance": 0.585, "data_chance": 0.466, "price": 0.42, "sent": "2026-12-29T23:50:21.550841+00:00", "side": "no", "ticker": "KXXRP15M-26DEC291900-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.555, "data_chance": 0.4142, "price": 0.45, "sent": "2026-12-29T23:50:24.055219+00:00", "side": "no", "ticker": "KXDOGE15M-26DEC291900-00", "type": "crypto 15-min"}
+{"kalshi_chance": 0.31, "price": 0.32, "sent": "2026-12-30T00:20:56.303902+00:00", "side": "yes", "ticker": "KXNHL1PTOTAL-26DEC29NSHTB-4", "type": "new market"}
+{"kalshi_chance": 0.48, "price": 0.49, "sent": "2026-12-30T00:20:56.303902+00:00", "side": "yes", "ticker": "KXNHLSPREAD-26DEC29DALOTT-OTT4", "type": "new market"}
+{"kalshi_chance": 0.71, "price": 0.72, "sent": "2026-12-30T00:51:29.466448+00:00", "side": "yes", "ticker": "KXEBASKETBALLGAME-26DEC292204BRANDEVI-DEVI", "type": "new market"}
+{"kalshi_chance": 0.205, "price": 0.21, "sent": "2026-12-30T00:51:29.466448+00:00", "side": "yes", "ticker": "KXNHLSPREAD-26DEC29CBJMTL-CBJ4", "type": "new market"}
+{"kalshi_chance": 0.515, "price": 0.52, "sent": "2026-12-30T00:51:29.466448+00:00", "side": "yes", "ticker": "KXNHLTOTAL-26DEC29CARPIT-11", "type": "new market"}
+{"crowd_chance": 0.875, "data_chance": 0.7681, "price": 0.88, "sent": "2026-12-30T01:20:06.931017+00:00", "side": "yes", "ticker": "KXDOGE15M-26DEC292030-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.59, "price": 0.61, "sent": "2026-12-30T01:23:16.821130+00:00", "side": "yes", "ticker": "KXEBASKETBALLGAME-26DEC292259JOSHJIMM-JOSH", "type": "new market"}
+{"kalshi_chance": 0.55, "price": 0.57, "sent": "2026-12-30T01:23:16.821130+00:00", "side": "yes", "ticker": "KXNBLSPREAD-26DEC300330A36BRI-A363", "type": "new market"}
+{"kalshi_chance": 0.105, "price": 0.11, "sent": "2026-12-30T01:23:16.821130+00:00", "side": "yes", "ticker": "KXNHLSPREAD-26DEC29VGKCHI-VGK4", "type": "new market"}
+{"kalshi_chance": 0.225, "price": 0.23, "sent": "2026-12-30T01:54:55.618735+00:00", "side": "yes", "ticker": "KXNCAAMBTOTAL-26DEC29PENNMSU-183", "type": "new market"}
+{"crowd_chance": 0.725, "data_chance": 0.5721, "price": 0.73, "sent": "2026-12-30T02:20:58.352479+00:00", "side": "yes", "ticker": "KXETH15M-26DEC292130-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.815, "price": 0.82, "sent": "2026-12-30T02:26:07.636823+00:00", "side": "no", "ticker": "KXNCAAFSPREAD-26DEC29HOUORE-ORE24", "type": "new market"}
+{"kalshi_chance": 0.125, "price": 0.13, "sent": "2026-12-30T02:26:07.636823+00:00", "side": "yes", "ticker": "KXNHLSPREAD-26DEC29STLCOL-COL4", "type": "new market"}
+{"kalshi_chance": 0.9, "price": 0.92, "sent": "2026-12-30T02:56:52.763149+00:00", "side": "yes", "ticker": "KXNCAAMBTOTAL-26DEC29PACUSU-113", "type": "new market"}
+{"crowd_chance": 0.335, "data_chance": 0.4793, "price": 0.67, "sent": "2026-12-30T03:20:46.969397+00:00", "side": "no", "ticker": "KXETH15M-26DEC292230-30", "type": "crypto 15-min"}
+{"kalshi_chance": 0.48, "price": 0.5, "sent": "2026-12-30T03:27:26.208314+00:00", "side": "yes", "ticker": "KXKBLSPREAD-26DEC300500DAEPHO-DAE3", "type": "new market"}
+{"kalshi_chance": 0.6, "price": 0.62, "sent": "2026-12-30T03:27:26.208314+00:00", "side": "yes", "ticker": "KXNHL1PTOTAL-26DEC29TORANA-4", "type": "new market"}
+{"kalshi_chance": 0.21, "price": 0.23, "sent": "2026-12-30T03:27:26.208314+00:00", "side": "yes", "ticker": "KXNHLTOTAL-26DEC29TORANA-11", "type": "new market"}
+{"crowd_chance": 0.105, "data_chance": 0.2222, "price": 0.9, "sent": "2026-12-30T03:50:40.807351+00:00", "side": "no", "ticker": "KXBTC15M-26DEC292300-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.105, "data_chance": 0.2183, "price": 0.9, "sent": "2026-12-30T03:50:45.242651+00:00", "side": "no", "ticker": "KXXRP15M-26DEC292300-00", "type": "crypto 15-min"}
+{"crowd_chance": 0.265, "data_chance": 0.3967, "price": 0.74, "sent": "2026-12-30T04:35:32.206072+00:00", "side": "no", "ticker": "KXBTC15M-26DEC292345-45", "type": "crypto 15-min"}
+{"crowd_chance": 0.185, "data_chance": 0.2861, "price": 0.82, "sent": "2026-12-30T04:50:29.275583+00:00", "side": "no", "ticker": "KXBTC15M-26DEC300000-00", "type": "crypto 15-min"}
+{"kalshi_chance": 0.535, "price": 0.55, "sent": "2026-12-30T05:00:31.089917+00:00", "side": "yes", "ticker": "KXNBA1HSPREAD-26DEC30NYKUTA-NYK2", "type": "new market"}
+{"kalshi_chance": 0.485, "price": 0.5, "sent": "2026-12-30T05:00:31.089917+00:00", "side": "yes", "ticker": "KXNBA1QSPREAD-26DEC30NYKUTA-NYK2", "type": "new market"}
+{"kalshi_chance": 0.49, "price": 0.5, "sent": "2026-12-30T05:00:31.089917+00:00", "side": "yes", "ticker": "KXNBA3QSPREAD-26DEC30NYKUTA-NYK2", "type": "new market"}
